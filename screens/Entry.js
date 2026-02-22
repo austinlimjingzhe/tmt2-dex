@@ -10,7 +10,9 @@ import {
   buildTypeChartMap,
   getAllAttackTypes,
   calcWeakResGrouped,
-} from "../utils/TypeEffectiveness";
+  formatWeaknesses,
+  formatResistances,
+} from "../utils/typeEffectiveness";
 
 const entryBg = require("../assets/background/pokedex_swsh_template.jpg");
 const ENTRY_RATIO = 4 / 3;
