@@ -4,7 +4,7 @@
     "slug": "tmt-pokedex",
     "version": "1.0.0",
     "orientation": "landscape",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/pokeball.png",
     "userInterfaceStyle": "dark",
     "splash": {
       "image": "./assets/splash-icon.png",
@@ -17,7 +17,7 @@
     "android": {
       "softwareKeyboardLayoutMode": "resize",
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./assets/pokeball.png",
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
