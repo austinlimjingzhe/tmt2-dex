@@ -2,6 +2,7 @@ import { StyleSheet, View, Text, Pressable, Image, ScrollView } from "react-nati
 import Frame from "../components/Frame";
 import PillButton from "../components/PillButton";
 import { useEffect, useMemo, useState } from "react";
+import sprites from "../assets/pokemon/index";
 import Papa from "papaparse";
 import { Asset } from "expo-asset";
 
@@ -17,7 +18,7 @@ import {
 const entryBg = require("../assets/background/pokedex_swsh_template.jpg");
 const ENTRY_RATIO = 4 / 3;
 
-const placeholderSprite = require("../assets/pokemon/question-mark.png");
+const placeholderSprite = require("../assets/pokemon/decamark.png");
 
 // Cache across navigations so you don't reload CSV every time
 let TYPE_CHART_CACHE = null;
@@ -27,7 +28,15 @@ export default function EntryScreen({ route, navigation }) {
 
   const id = route?.params?.id ?? "???";
   const pokemonName = route?.params?.name ?? "Placeholder";
+  const pokemonCategory = route?.params?.category ?? "Placeholder";
+  const pokemonHeight = route?.params?.height ?? "0.0m";
+  const pokemonWeight = route?.params?.weight ?? "0.0kg";
   const types = route?.params?.types ?? []; // ["FIRE","MONKE"] etc.
+  const nationalDex = route?.params?.nationalDex ?? route?.params?.national ?? "";
+
+  // pick sprite: try nationalDex -> id -> decamark -> placeholder
+  const idKey = String(nationalDex ?? "").trim() || String(id ?? "").replace(/^0+/, "");
+  const spriteSource = (idKey && sprites[idKey]) || sprites["decamark"] || placeholderSprite;
 
   const [chartReady, setChartReady] = useState(false);
   const [grouped, setGrouped] = useState(null);
@@ -44,7 +53,7 @@ export default function EntryScreen({ route, navigation }) {
 
       // Your file name (with spaces) — must match exactly
       const asset = Asset.fromModule(
-        require("../assets/data/Too Many Types 2.csv")
+        require("../assets/data/Too_Many_Types_2.csv")
       );
       await asset.downloadAsync();
 
@@ -128,6 +137,9 @@ export default function EntryScreen({ route, navigation }) {
           <Text style={styles.dexNumber} numberOfLines={1}>
             #{String(id).padStart(3, "0")}
           </Text>
+          <Text style={styles.pokemonCategory} numberOfLines={1}>
+            {pokemonCategory} Pokemon
+          </Text>
           <Text style={styles.nameInBar} numberOfLines={1} ellipsizeMode="tail">
             {pokemonName}
           </Text>
@@ -135,7 +147,7 @@ export default function EntryScreen({ route, navigation }) {
 
         {/* Sprite area */}
         <View style={styles.spriteBox}>
-          <Image source={placeholderSprite} style={styles.sprite} />
+          <Image source={spriteSource} style={styles.sprite} />
         </View>
 
         {/* Types pill row (from route params) */}
@@ -154,6 +166,15 @@ export default function EntryScreen({ route, navigation }) {
             )}
           </View>
         </View>
+        
+        <Text style={styles.pokemonHeight} numberOfLines={1}>
+          {pokemonHeight}
+        </Text>
+
+        <Text style={styles.pokemonWeight} numberOfLines={1}>
+          {pokemonWeight}
+        </Text>
+
       </View>
 
       {/* Info panel (big white box overlay text) */}
@@ -225,13 +246,41 @@ const styles = StyleSheet.create({
   },
 
   nameInBar: {
-    left: 40,
-    top: 2,
+    position: "absolute",
+    left: 280,
+    top: 10,
     color: "white",
     fontSize: 12,
     fontWeight: "800",
     flexShrink: 1,
     maxWidth: 220,
+  },
+
+  pokemonCategory: {
+    position: "absolute",
+    left: 180,
+    top: 53,
+    color: "rgba(0,0,0,0)",
+    fontSize: 20,
+    fontWeight: "500",
+  },
+
+  pokemonHeight: {
+    position: "absolute",
+    left: 355,
+    top: 178,
+    color: "rgba(0,0,0,0)",
+    fontSize: 12,
+    fontWeight: "500",
+  },
+
+  pokemonWeight: {
+    position: "absolute",
+    left: 355,
+    top: 205,
+    color: "rgba(0,0,0,0)",
+    fontSize: 12,
+    fontWeight: "500",
   },
 
   spriteBox: {

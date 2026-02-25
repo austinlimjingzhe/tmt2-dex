@@ -1,0 +1,466 @@
+﻿Dex,Name,Type 1,Type 2,Type 3,Height,Weight,Category,National Dex
+1,Sprigatito,Grass,Cat,,1'04' / 0.4m,9lb / 4.1kg,Grass Cat,906
+2,Floragato,Grass,Magic,Cat,2'11' / 0.9m,26.9lb / 12.2kg,Grass Cat,907
+3,Meowscarada,Grass ,Magic,Furry,4'11' / 1.5m,68.8lb / 31.2kg,Magician,908
+4,Chimchar,Fire,Monke,,1'08' / 0.5m,13.7lb / 6.2kg,Chimp,390
+5,Monferno,Fire,Monke,,2'11' / 0.9m,48.5lb / 22kg,Playful,391
+6,Infernape,Firefighting,Monke,Goku,3'11' / 1.2m,121.3lb / 55kg,Flame,392
+7,Froakie,Water,Frog,,1'00' / 0.3m,15.4lb / 7kg,Bubble Frog,656
+8,Frogadier,Water,Frog,Ninja,2'00' / 0.6m,24lb / 10.9kg,Bubble Frog,657
+9,Greninja,Water,Anime,Ninja,4'11' / 1.5m,88.2lb / 40kg,Ninja,658
+10,Rattata,Rat,,,1'00' / 0.3m,8.4lb / 3.8kg,Mouse,19
+11,Raticate,Hater,Rat,,2'04' / 0.7m,56.2lb / 25.5kg,Mouse,20
+12,Pidove,Boring,Bird,,1'00' / 0.3m,4.6lb / 2.1kg,Tiny Pigeon,519
+13,Tranquill,Boring,Bird,,2'00' / 0.6m,33.1lb / 15kg,Wild Pigeon,520
+14,Unfezant,Boring,Bird,,3'11' / 1.2m,63.9lb / 29kg,Proud,521
+15,Sewaddle,Silly,Bean,Bug,1'00' / 0.3m,5.5lb / 2.5kg,Sewing,540
+16,Swadloon,Silly,Bean,Bug,1'08' / 0.5m,16.1lb / 7.3kg,Leaf-Wrapped,541
+17,Leavanny,Silly,Bean,Bug,3'11' / 1.2m,45.2lb / 20.5kg,Nurturing,542
+18,Zigzagoon (Galar),Dark,Rat,,1'04' / 0.4m,38.6lb / 17.5kg,Tiny Raccoon,263
+19,Linoone (Galar),Dark,Rat,,1'08' / 0.5m,71.7lb / 32.5kg,Rushing,264
+20,Obstagoon,Sharp,Dark,Rat,5'03' / 1.6m,101.4lb / 46kg,Blocking,862
+21,Pidgey,Bird,,,1'00' / 0.3m,4lb / 1.8kg,Tiny Bird,16
+22,Pidgeotto,Bird,Bird,,3'07' / 1.1m,66.1lb / 30kg,Bird,17
+23,Pidgeot,Bird,Bird,Bird,7'03' / 2.2m,111.3lb / 50.5kg,Bird,18
+24,Pichu,Baby,Pikachu,,1'00' / 0.3m,4.4lb / 2kg,Tiny Mouse,172
+25,Pikachu,Pikachu,,,1'04' / 0.4m,13.2lb / 6kg,Mouse,25
+26,Raichu,Future,Pikachu,,3'03' / 1m,57.3lb / 26kg,Mouse,26
+27,Pawmi,Boring,Electric,Rat,1'00' / 0.3m,5.5lb / 2.5kg,Mouse,921
+28,Pawmo,Boring,Electric,Rat,1'04' / 0.4m,14.3lb / 6.5kg,Mouse,922
+29,Pawmot,Boring,Electric,Rat,2'11' / 0.9m,90.4lb / 41kg,Hands-On,923
+30,Tandemaus,Family,,,1'00' / 0.3m,4lb / 1.8kg,Couple,924
+31.1,Maushold,Family,Guys,,1'00' / 0.3m,5.1lb / 2.3kg,Family,925
+31.2,Mega Maushold,Family,Guys,,1'00' / 0.3m,5.1lb / 2.3kg,Family,925
+32,Shroodle,Poison,Rat,,0'08' / 0.2m,1.5lb / 0.7kg,Toxic Mouse,944
+33,Grafaiai,Poison,Monke,Monke,2'04' / 0.7m,60lb / 27.2kg,Toxic Monkey,945
+34,Joltik,Little,,,0'04' / 0.1m,1.3lb / 0.6kg,Attaching,595
+35.1,Whismur,Little,Yapper,,2'00' / 0.6m,35.9lb / 16.3kg,Whisper,293
+35.2,Mega Whismur,Little,Dragon,Yapper,2'00' / 0.6m,35.9lb / 16.3kg,Whisper,293
+36,Loudred,Yapper,,,3'03' / 1m,89.3lb / 40.5kg,Big Voice,294
+37,Exploud,Yapper,,,4'11' / 1.5m,185.2lb / 84kg,Loud Noise,295
+38,Lotad,Grass,Vibe,,1'08' / 0.5m,5.7lb / 2.6kg,Water Weed,270
+39,Lombre,Grass,Water,Vibe,3'11' / 1.2m,71.7lb / 32.5kg,Jolly,271
+40,Ludicolo,Grass,Water,Dance,4'11' / 1.5m,121.3lb / 55kg,Carefree,272
+41,Geodude,Boring,Ugly,Rock,1'04' / 0.4m,44.8lb / 20.3kg,Rock,74
+42,Graveler,Crab,Rock,,3'03' / 1m,242.5lb / 110kg,Rock,75
+43,Golem,Boring,Ugly,Rock,5'07' / 1.7m,696.7lb / 316kg,Megaton,76
+44,Shinx,Electric,Dark,,1'08' / 0.5m,20.9lb / 9.5kg,Flash,403
+45,Luxio,Electric,Dark,,2'11' / 0.9m,67.2lb / 30.5kg,Spark,404
+46,Luxray,Electric,Dark,,4'07' / 1.4m,92.6lb / 42kg,Gleam Eyes,405
+47,Exeggcute,Food,Guys,,1'04' / 0.4m,5.5lb / 2.5kg,Egg,102
+48,Exeggutor,Grass,Guys,,35'09' / 10.9m,916.2lb / 415.6kg,Coconut,103
+49,Wimpod,Ugly,Little,Bug,1'08' / 0.5m,26.5lb / 12kg,Turn Tail,767
+50,Golisopod,Bug,Kaiju,,7'07' / 2.3m,326.3lb / 148kg,Hard Scale,768
+51,Kricketot,Bug,Song,,1'00' / 0.3m,4.9lb / 2.2kg,Cricket,401
+52,Kricketune,Bug,Song,,3'03' / 1m,56.2lb / 25.5kg,Cricket,402
+53,Ralts,Magic,Brat,,1'04' / 0.4m,14.6lb / 6.6kg,Feeling,280
+54,Kirlia,Magic,Brat,,2'07' / 0.8m,44.5lb / 20.2kg,Emotion,281
+55.1,Gardevoir,Magic,Brat,Gender,5'03' / 1.6m,106.7lb / 48.4kg,Embrace,282
+55.2,Mega Gardevoir,Magic,Brat,Gender,5'03' / 1.6m,106.7lb / 48.4kg,Embrace,282
+56.1,Gallade,Sharp,Brat,Gender,5'03' / 1.6m,124.3lb / 56.4kg,Blade,475
+56.2,Mega Gallade,Sharp,Brat,Gender,5'03' / 1.6m,124.3lb / 56.4kg,Blade,475
+57,Slakoth,Boring,Stinky,,2'07' / 0.8m,52.9lb / 24kg,Slacker,287
+58,Vigoroth,Boring,Sharp,,4'07' / 1.4m,102.5lb / 46.5kg,Wild Monkey,288
+59,Slaking,Boring,Stinky,,6'07' / 2m,287.7lb / 130.5kg,Lazy,289
+60.1,Sableye,Goblin,Gamer,,1'08' / 0.5m,354.9lb / 161kg,Darkness,302
+60.2,Mega Sableye,Goblin,Gamer,Wealthy,1'08' / 0.5m,354.9lb / 161kg,Darkness,302
+61,Mankey,Hater,Monke,,1'08' / 0.5m,61.7lb / 28kg,Pig Monkey,56
+62,Primeape,Hater,Monke,,3'03' / 1m,70.5lb / 32kg,Pig Monkey,57
+63.1,Annihilape,Unalive,Hater,Monke,3'11' / 1.2m,123.5lb / 56kg,Rage Monkey,979
+63.2,Mega Annihilape,Unalive,Hater,Monke,3'11' / 1.2m,123.5lb / 56kg,Rage Monkey,979
+64,Yoshi,Mario,Dragon,,5'11' / m,103.6lb / kg,Mariomon,Yoshi
+65,Birdo,Mario,Fairy,Gender,5'11' / m,51.8lb / kg,Mariomon,Birdo
+66,Goomba,Little,Mario,,2'04' / m,13.2lb / kg,Mariomon,Goomba
+67,Goombastak,Mario,Guys,,9'02' / m,52.9lb / kg,Mariomon,Goombastak
+68,Koopa Troopa,Normal,Mario,,3'03' / m,19.8lb / kg,Mariomon,Koopa Troopa
+69,Paratroopa,Flying,Mario,,3'03' / m,24.3lb / kg,Mariomon,Paratroopa
+70,Dry Bones,Unalive,Mario,,3'03' / m,7.7lb / kg,Mariomon,Dry Bones
+71,Chain Chomp,Steel,Mario,,13'01' / m,329.6lb / kg,Mariomon,Chain Chomp
+72,Luma,Psychic,Space,Mario,2'00' / m,6.6lb / kg,Mariomon,Luma
+73,Frog,Mario,Frog,, / m,lb / kg,Mariomon,Frog
+74,Moo Moo,Mario,Food,, / m,lb / kg,Mariomon,Moo Moo
+75,Tinkatink,Fairy,Steel,Hater,1'04' / 0.4m,19.6lb / 8.9kg,Metalsmith,957
+76,Tinkatuff,Fairy,Steel,Hater,2'04' / 0.7m,130.3lb / 59.1kg,Hammer,958
+77,Tinkaton,Fairy,Steel,Hater,2'04' / 0.7m,248.7lb / 112.8kg,Hammer,959
+78,Rookidee,Flying,Bird,,0'08' / 0.2m,4lb / 1.8kg,Tiny Bird,821
+79,Corvisquire,Flying,Bird,,2'07' / 0.8m,35.3lb / 16kg,Raven,822
+80.1,Corviknight,Sharp,Flying,Bird,7'03' / 2.2m,165.3lb / 75kg,Raven,823
+80.2,Mega Corviknight (Gmax),Sharp,Flying,Bird,7'03' / 2.2m,165.3lb / 75kg,Raven,823
+81,Girafarig,Normal,Psychic,Guys,4'11' / 1.5m,91.5lb / 41.5kg,Long Neck,203
+82,Farigiraf,Normal,Psychic,Guys,10'06' / 3.2m,352.7lb / 160kg,Long Neck,981
+83,Capsakid,Baby,Bean,,1'00' / 0.3m,6.6lb / 3kg,Spicy Pepper,951
+84,Scovillain,Grass,Fire,Guys,3'11' / 1.2m,48.5lb / 22kg,Spicy Pepper,952
+85,Foongus,Sus,,,0'08' / 0.2m,2.2lb / 1kg,Mushroom,590
+86,Amoonguss,Sus,,,2'00' / 0.6m,23.1lb / 10.5kg,Mushroom,591
+87,Chatot,Yapper,Song,Bird,1'08' / 0.5m,4.2lb / 1.9kg,Music Note,441
+88,Inkay,Silly,Psychic,,1'04' / 0.4m,7.7lb / 3.5kg,Revolving,686
+89.1,Malamar,Dark,Uno Reverse,Psychic,9'06' / 2.9m,153.9lb / 69.8kg,Overturning,687
+89.2,Mega Malamar,Silly,Friend,Psychic,9'06' / 2.9m,153.9lb / 69.8kg,Overturning,687
+90.1,Oricorio Baile,Fire ,Dance,Bird,2'00' / 0.6m,7.5lb / 3.4kg,Dancing,741
+90.2,Oricorio Pa'u,Psychic,Dance,Bird,2'00' / 0.6m,7.5lb / 3.4kg,Dancing,741
+90.3,Oricorio Pom-Pom,Electric,Dance,Bird,2'00' / 0.6m,7.5lb / 3.4kg,Dancing,741
+90.4,Oricorio Sensu,Ghost,Dance,Bird,2'00' / 0.6m,7.5lb / 3.4kg,Dancing,741
+91,Corphish,Crab,,,2'00' / 0.6m,25.4lb / 11.5kg,Ruffian,341
+92.1,Crawdaunt,Dark,Crab,,3'07' / 1.1m,72.3lb / 32.8kg,Rogue,342
+92.2,Mega Crawdaunt,Dark,Kaiju,Crab,3'07' / 1.1m,72.3lb / 32.8kg,Rogue,342
+93,Bonsly,Baby,Sus,,1'08' / 0.5m,33.1lb / 15kg,Bonsai,438
+94,Sudowoodo,Sus,Rock,,3'11' / 1.2m,83.8lb / 38kg,Imitation,185
+95,Machop,Little ,Stinky,Fighting,2'07' / 0.8m,43lb / 19.5kg,Superpower,66
+96,Machoke,Stinky,Fighting,,4'11' / 1.5m,155.4lb / 70.5kg,Superpower,67
+97.1,Machamp,Stinky,Fighting,Crab,5'03' / 1.6m,286.6lb / 130kg,Superpower,68
+97.2,Mega Machamp,Stinky,Fighting,Crab,5'03' / 1.6m,286.6lb / 130kg,Superpower,68
+98,Cleffa,Baby,Space,Fairy,1'00' / 0.3m,6.6lb / 3kg,Star Shape,173
+99,Clefairy,Dance,Space,Fairy,2'00' / 0.6m,16.5lb / 7.5kg,Fairy,35
+100,Clefable,Dance,Space,Fairy,4'03' / 1.3m,88.2lb / 40kg,Fairy,36
+101,Chikorita,Grass,Bean,,2'11' / 0.9m,14.1lb / 6.4kg,Leaf,152
+102,Bayleef,Grass,Bean,,3'11' / 1.2m,34.8lb / 15.8kg,Leaf,153
+103,Meganium,Grass,Bean,Fairy,5'11' / 1.8m,221.6lb / 100.5kg,Herb,154
+104,Fennekin,Fire,Magic,,1'04' / 0.4m,20.7lb / 9.4kg,Fox,653
+105,Braixen,Fire,Magic,Furry,3'03' / 1m,32lb / 14.5kg,Fox,654
+106,Delphox,Fire,Magic,Furry,4'11' / 1.5m,86lb / 39kg,Fox,655
+107,Popplio,Water,Silly,,1'04' / 0.4m,16.5lb / 7.5kg,Sea Lion,728
+108,Brionne,Water,Silly,,2'00' / 0.6m,38.6lb / 17.5kg,Pop Star,729
+109,Primarina,Water,Silly,Song,5'11' / 1.8m,97lb / 44kg,Soloist,730
+110,Eevee,Boring,Cat,,1'00' / 0.3m,14.3lb / 6.5kg,Evolution,133
+111,Vaporeon,Freak,Water,Cat,3'03' / 1m,63.9lb / 29kg,Bubble Jet,134
+112,Jolteon,Sharp,Electric,Cat,2'07' / 0.8m,54lb / 24.5kg,Lightning,135
+113,Flareon,Fluffy,Fire,Cat,2'11' / 0.9m,55.1lb / 25kg,Flame,136
+114,Espeon,Psychic,Space,Cat,2'11' / 0.9m,58.4lb / 26.5kg,Sun,196
+115,Umbreon,Dark,Ninja,Cat,3'03' / 1m,59.5lb / 27kg,Moonlight,197
+116,Leafeon,Grass,Bean,Cat,3'03' / 1m,56.2lb / 25.5kg,Verdant,470
+117,Glaceon,Ice,Brat,Cat,2'07' / 0.8m,57.1lb / 25.9kg,Fresh Snow,471
+118,Sylveon,Gender,Fairy,Cat,3'03' / 1m,51.8lb / 23.5kg,Intertwining,700
+119.1,Rotom,Electric,Thing,,1'00' / 0.3m,0.7lb / 0.3kg,Plasma,479
+119.2,Rotom-Wash,Water,Thing,,1'00' / 0.3m,0.7lb / 0.3kg,Plasma,479
+119.3,Rotom-Mow,Grass,Thing,,1'00' / 0.3m,0.7lb / 0.3kg,Plasma,479
+119.4,Rotom-Heat,Fire,Thing,,1'00' / 0.3m,0.7lb / 0.3kg,Plasma,479
+119.5,Rotom-Fan,Flying,Thing,,1'00' / 0.3m,0.7lb / 0.3kg,Plasma,479
+119.6,Rotom-Frost,Ice,Thing,,1'00' / 0.3m,0.7lb / 0.3kg,Plasma,479
+120,Spinda,Dance,,,3'07' / 1.1m,11lb / 5kg,Spot Panda,327
+121,Unown,Holy,,,1'08' / 0.5m,11lb / 5kg,Symbol,201
+122,Rhydon,Deez Nuts,,,6'03' / 1.9m,264.6lb / 120kg,Drill,112
+123,Cramorant,Silly,Water,Bird,2'07' / 0.8m,39.7lb / 18kg,Gulp,845
+124,Zorua,Sus,Furry,,2'04' / 0.7m,27.6lb / 12.5kg,Tricky Fox,570
+125,Zoroark,Sus,Furry,Anime,5'03' / 1.6m,160.9lb / 73kg,Illusion Fox,571
+126,Oddish,Little ,Grass,Bean,1'08' / 0.5m,11.9lb / 5.4kg,Weed,43
+127,Gloom,Stinky,Grass,Bean,2'07' / 0.8m,19lb / 8.6kg,Weed,44
+128,Vileplume,Stinky,Grass,Bean,3'11' / 1.2m,41lb / 18.6kg,Flower,45
+129,Bellossom,Grass,Dance,,1'04' / 0.4m,12.8lb / 5.8kg,Flower,182
+130,Buneary,Fluffy,,,1'04' / 0.4m,12.1lb / 5.5kg,Rabbit,427
+131,Lopunny,Fluffy,Furry,,4'03' / 1.3m,62.4lb / 28.3kg,Rabbit,428
+132,Hoppip,Holy,Friend,,1'04' / 0.4m,1.1lb / 0.5kg,Cottonweed,187
+133,Skiploom,Holy,Friend,,2'00' / 0.6m,2.2lb / 1kg,Cottonweed,188
+134,Jumpluff,Holy,Friend,,2'07' / 0.8m,6.6lb / 3kg,Cottonweed,189
+135,Azurill,Baby,Gender,Ball,0'08' / 0.2m,4.4lb / 2kg,Polka Dot,298
+136,Marill,Water,Gender,Ball,1'04' / 0.4m,18.7lb / 8.5kg,Aqua Mouse,183
+137,Azumarill,Water,Gender,Ball,2'07' / 0.8m,62.8lb / 28.5kg,Aqua Rabbit,184
+138,Sandile,Florida,Ground,,2'04' / 0.7m,33.5lb / 15.2kg,Desert Croc,551
+139,Krokorok,Florida,Ground,,3'03' / 1m,73.6lb / 33.4kg,Desert Croc,552
+140,Krookodile,Florida,Ground,,4'11' / 1.5m,212.3lb / 96.3kg,Intimidation,553
+141,Magnemite,Electric,Baby,,1'00' / 0.3m,13.2lb / 6kg,Magnet,81
+142,Magneton,Electric,Guys,,3'03' / 1m,132.3lb / 60kg,Magnet,82
+143,Magnezone,Future,Electric,,3'11' / 1.2m,396.8lb / 180kg,Magnet Area,462
+144,Oranguru,Psychic,Monke,,4'11' / 1.5m,167.6lb / 76kg,Sage,765
+145,Passimian,Monke,Ball,,6'07' / 2m,182.5lb / 82.8kg,Teamwork,766
+146,Flabébé,Baby,Fairy,,0'04' / 0.1m,0.2lb / 0.1kg,Single Bloom,669
+147,Floette,Little ,Fairy,,0'08' / 0.2m,2lb / 0.9kg,Single Bloom,670
+148,Florges,Fairy,Girlboss,,3'07' / 1.1m,22lb / 10kg,Garden,671
+149,Slowpoke,Water,Vibe,,3'11' / 1.2m,79.4lb / 36kg,Dopey,79
+150.1,Slowbro,Water,Vibe,,5'03' / 1.6m,155.4lb / 70.5kg,Hermit Crab,80
+150.2,Mega Slowbro,Gatekeep,Water,Vibe,5'03' / 1.6m,155.4lb / 70.5kg,Hermit Crab,80
+151,Slowking,Holy,Water,Vibe,5'11' / 1.8m,175.3lb / 79.5kg,Royal,199
+152,Stonjourner,Gatekeep,Rock,Guys,8'02' / 2.5m,1146.4lb / 520kg,Big Rock,874
+153,Tauros,Normal,Food,,4'07' / 1.4m,242.5lb / 110kg,Wild Bull,128
+154,Sandshrew,Ground,Friend,,2'04' / 0.7m,88.2lb / 40kg,Mouse,27
+155,Sandslash,Sharp,Ground,Friend,3'11' / 1.2m,121.3lb / 55kg,Mouse,28
+156,Buizel,Water,Fluffy,,2'04' / 0.7m,65lb / 29.5kg,Sea Weasel,418
+157,Floatzel,Water,Fluffy,,3'07' / 1.1m,73.9lb / 33.5kg,Sea Weasel,419
+158,Salandit,Poison,Fire,Rat,2'00' / 0.6m,10.6lb / 4.8kg,Toxic Lizard,757
+159,Salazzle,Poison,Fire,Girlboss,3'11' / 1.2m,48.9lb / 22.2kg,Toxic Lizard,758
+160,Purrloin,Dark,Cat,,1'04' / 0.4m,22.3lb / 10.1kg,Devious,509
+161,Liepard,Dark,Cat,,3'07' / 1.1m,82.7lb / 37.5kg,Cruel,510
+162,Throh,Fighting,Stinky,,4'03' / 1.3m,122.4lb / 55.5kg,Judo,538
+163,Sawk,Fighting,Deez Nuts,,4'07' / 1.4m,112.4lb / 51kg,Karate,539
+164,Murkrow,Dark,Flying,VGC,1'08' / 0.5m,4.6lb / 2.1kg,Darkness,198
+165,Honchkrow,Ugly ,Bird,,2'11' / 0.9m,60.2lb / 27.3kg,Big Boss,430
+166,Drampa,Normal,Hater,Dragon,9'10' / 3m,407.9lb / 185kg,Placid,780
+167,Elgyem,Future,Space,Freak,1'08' / 0.5m,19.8lb / 9kg,Cerebral,605
+168,Beheeyem,Future,Space,Freak,3'03' / 1m,76.1lb / 34.5kg,Cerebral,606
+169,Tyrogue,Little,Fighting,,2'04' / 0.7m,46.3lb / 21kg,Scuffle,236
+170,Hitmonlee,Fighting,Florida,,4'11' / 1.5m,109.8lb / 49.8kg,Kicking,106
+171,Hitmonchan,Fighting,Gamer,,4'07' / 1.4m,110.7lb / 50.2kg,Punching,107
+172,Hitmontop,Fighting,Dance,,4'07' / 1.4m,105.8lb / 48kg,Handstand,237
+173.1,Wishiwashi,Baby,Water,,26'11' / 8.2m,173.3lb / 78.6kg,Small Fry,746
+173.2,Wishiwashi (Schooling),Water,Guys,,26'11' / 8.2m,173.3lb / 78.6kg,Small Fry,746
+174,Teddiursa,Normal,Baby,,2'00' / 0.6m,19.4lb / 8.8kg,Little Bear,216
+175,Ursaring,Normal,Ground,Hater,5'11' / 1.8m,277.3lb / 125.8kg,Hibernator,217
+176.1,Ursaluna,Ancient,Normal,Ground,8'10' / 2.7m,734.1lb / 333kg,Peat,901
+176.2,Ursaluna (Blood Moon),Future,Normal,Ground,8'10' / 2.7m,734.1lb / 333kg,Peat,901
+177,Houndour,Little,Fire,Cat,2'00' / 0.6m,23.8lb / 10.8kg,Dark,228
+178,Houndoom,Fire,Cat,,6'03' / 1.9m,109.1lb / 49.5kg,Dark,229
+179,Furfrou,Fluffy,Wealth,,3'11' / 1.2m,61.7lb / 28kg,Poodle,676
+180,Aron,Ancient,Steel,,1'04' / 0.4m,132.3lb / 60kg,Iron Armor,304
+181,Lairon,Ancient,Steel,,2'11' / 0.9m,264.6lb / 120kg,Iron Armor,305
+182.1,Aggron,Ancient,Steel,,7'03' / 2.2m,870.8lb / 395kg,Iron Armor,306
+182.2,Mega Aggron,Ancient,Steel,,7'03' / 2.2m,870.8lb / 395kg,Iron Armor,306
+183,Vulpix (Alola),Little,Ice,Cat,2'00' / 0.6m,21.8lb / 9.9kg,Fox,37
+184,Ninetails (Alola),Ice,Cat,,3'07' / 1.1m,43.9lb / 19.9kg,Fox,38
+185,Zubat,Boring,Poison,Flying,2'07' / 0.8m,16.5lb / 7.5kg,Bat,41
+186,Golbat,Flying,Poison,Freak,5'03' / 1.6m,121.3lb / 55kg,Bat,42
+187,Crobat,Flying,Poison,Freak,5'11' / 1.8m,165.3lb / 75kg,Bat,169
+188,Doduo,Bird,Guys,,4'07' / 1.4m,86.4lb / 39.2kg,Twin Bird,84
+189,Dodrio,Bird,Guys,,5'11' / 1.8m,187.8lb / 85.2kg,Triple Bird,85
+190,Wooper (Paldea),Stinky,Friend,,1'04' / 0.4m,24.3lb / 11kg,Water Fish,194
+191,Clodsire,Stinky,Friend,,5'11' / 1.8m,491.6lb / 223kg,Water Fish,980
+192,Meowth,Wealth,Cat,,1'04' / 0.4m,16.5lb / 7.5kg,Scratch Cat,52
+193,Persian,Wealth,Cat,,3'07' / 1.1m,72.8lb / 33kg,Classy Cat,53
+194,Crabrawler,Fighting,Crab,,2'00' / 0.6m,15.4lb / 7kg,Boxing,739
+195,Crabominable,Ugly,Ice,Crab,8'06' / 2.6m,557.3lb / 252.8kg,Woolly Crab,740
+196,Combee,Bug,Flying,Guys,1'00' / 0.3m,12.1lb / 5.5kg,Tiny Bee,415
+197,Vespiquen,Bug,Flying,Girlboss,3'11' / 1.2m,84.9lb / 38.5kg,Beehive,416
+198,Aipom,Monke,,,2'07' / 0.8m,25.4lb / 11.5kg,Long Tail,190
+199,Ambipom,Monke,Crab,,3'11' / 1.2m,44.8lb / 20.3kg,Long Tail,424
+200,Bulbasaur,Grass,Anime,Frog,2'04' / 0.7m,15.2lb / 6.9kg,Seed,1
+201,Ivysaur,Grass,Poison,Frog,3'03' / 1m,28.7lb / 13kg,Seed,2
+202.1,Venusaur,Grass,Poison,Frog,7'10' / 2.4m,342.8lb / 155.5kg,Seed,3
+202.2,Mega Venusaur,Grass,Poison,Frog,7'10' / 2.4m,342.8lb / 155.5kg,Seed,3
+203,Charmander,Fire,Anime,,2'00' / 0.6m,18.7lb / 8.5kg,Lizard,4
+204,Charmeleon,Fire,Boring,,3'07' / 1.1m,41.9lb / 19kg,Flame,5
+205.1,Charizard,Fire,Flying,Anime,5'07' / 1.7m,221.6lb / 100.5kg,Flame,6
+205.2,Mega Charizard X,Fire,Dragon,Anime,5'07' / 1.7m,221.6lb / 100.5kg,Flame,6
+205.3,Mega Charizard Y,Fire,Flying,Anime,5'07' / 1.7m,221.6lb / 100.5kg,Flame,6
+206,Squirtle,Water,Anime,,1'08' / 0.5m,19.8lb / 9kg,Tiny Turtle,7
+207,Wartortle,Water,Boring,,3'03' / 1m,49.6lb / 22.5kg,Turtle,8
+208.1,Blastoise,Water,Gun,,5'03' / 1.6m,222.9lb / 101.1kg,Shellfish,9
+208.2,Mega Blastoise,Steel,Water,Gun,5'03' / 1.6m,222.9lb / 101.1kg,Shellfish,9
+209.1,Absol,Sharp,Dark,,3'11' / 1.2m,108lb / 49kg,Disaster,359
+209.2,Mega Absol,Sharp,Dark,Fairy,3'11' / 1.2m,108lb / 49kg,Disaster,359
+210,Magikarp,Boring,Water,,2'11' / 0.9m,22lb / 10kg,Fish,129
+211.1,Gyarados,Water,Kaiju,,21'04' / 6.5m,672.4lb / 305kg,Atrocious,130
+211.2,Mega Gyarados,Dark,Water,Kaiju,21'04' / 6.5m,672.4lb / 305kg,Atrocious,130
+212,Farfetch'd (Galar),Food,Bird,,2'07' / 0.8m,92.6lb / 42kg,Wild Duck,83
+213,Sirfetch'd,Wealth,Food,Bird,2'07' / 0.8m,257.9lb / 117kg,Wild Duck,865
+214,Litwick,Fire,Ghost,Thing,1'00' / 0.3m,6.8lb / 3.1kg,Candle,607
+215,Lampent,Fire,Ghost,Thing,2'00' / 0.6m,28.7lb / 13kg,Lamp,608
+216,Chandelure,Fire,Ghost,Thing,3'03' / 1m,75.6lb / 34.3kg,Luring,609
+217,Greavard,Unalive,Friend,,2'00' / 0.6m,77.2lb / 35kg,Ghost Dog,971
+218,Houndstone,Unalive,Friend,,6'07' / 2m,33.1lb / 15kg,Ghost Dog,972
+219,Growlithe,Fluffy,Fire,Friend,2'07' / 0.8m,50lb / 22.7kg,Puppy,58
+220,Arcanine,Fluffy,Fire,Friend,6'07' / 2m,370.4lb / 168kg,Legendary,59
+221,Gastly,Sus,Ghost,,4'03' / 1.3m,0.2lb / 0.1kg,Gas,92
+222,Haunter,Sus,Ghost,,5'03' / 1.6m,0.2lb / 0.1kg,Gas,93
+223.1,Gengar,Fast,Sus,Ghost,4'07' / 1.4m,89.3lb / 40.5kg,Shadow,94
+223.2,Mega Gengar,Fast,Unalive,Ghost,4'07' / 1.4m,89.3lb / 40.5kg,Shadow,94
+224,Snorunt,Little,Ice,,2'04' / 0.7m,37lb / 16.8kg,Shadow,361
+225,Glalie,Ice,Ball,,6'11' / 2.1m,772.1lb / 350.2kg,Face,362
+226,Froslass,Ice,Brat,,4'03' / 1.3m,58.6lb / 26.6kg,Snow Land,478
+227.1,Incineroar,Fire,Dark,VGC,5'11' / 1.8m,183lb / 83kg,Heel,727
+227.2,Mega Incineroar,Fire,Dark,VGC,5'11' / 1.8m,183lb / 83kg,Heel,727
+228,Pyukumuku,Water,Bean,,1'00' / 0.3m,2.6lb / 1.2kg,Sea Cucumber,771
+229,Diglett,Little,Ground,,0'08' / 0.2m,2.2lb / 1kg,Mole,50
+230,Dugtrio,Ground,Guys,,2'04' / 0.7m,146.8lb / 66.6kg,Mole,51
+231,Mr. Mime (Galar),Ice,Psychic,Dance,4'07' / 1.4m,125.2lb / 56.8kg,Barrier,122
+232,Mr. Rime,Ice,Psychic,Dance,4'11' / 1.5m,128.3lb / 58.2kg,Comedian,866
+233,Squawkabilly,Boring,Ugly,Bird,2'00' / 0.6m,5.3lb / 2.4kg,Parrot,931
+234,Nacli,Rock,Thing,,1'04' / 0.4m,35.3lb / 16kg,Rock Salt,932
+235,Naclstack,Rock,Frog,Thing,2'00' / 0.6m,231.5lb / 105kg,Rock Salt,933
+236,Garganacl,Rock,Kaiju,Thing,7'07' / 2.3m,529.1lb / 240kg,Rock Salt,934
+237,Impidimp,Dark,Uno Reverse,Goblin,1'04' / 0.4m,12.1lb / 5.5kg,Wily,859
+238,Morgrem,Dark,Uno Reverse,Goblin,2'07' / 0.8m,27.6lb / 12.5kg,Devious,860
+239.1,Grimmsnarl,Dark,Uno Reverse,Goblin,4'11' / 1.5m,134.5lb / 61kg,Bulk Up,861
+239.2,Mega Grimsnarl (Gmax),Dark,Uno Reverse,Goblin,4'11' / 1.5m,134.5lb / 61kg,Bulk Up,861
+240,Snom,Ice,Friend,,1'00' / 0.3m,8.4lb / 3.8kg,Worm,872
+241,Frosmoth,Ice,Magic,Friend,4'03' / 1.3m,92.6lb / 42kg,Frost Moth,873
+242,Milcery,Fairy,Food,,0'08' / 0.2m,0.7lb / 0.3kg,Cream,868
+243.1,Alcremie,Fairy,Food,,1'00' / 0.3m,1.1lb / 0.5kg,Cream,869
+243.2,Mega Alcremie (Gmax),Fairy,Food,,1'00' / 0.3m,1.1lb / 0.5kg,Cream,869
+244,Paras,Hater,Bug,Crab,1'00' / 0.3m,11.9lb / 5.4kg,Mushroom,46
+245,Parasect,Ugly,Bug,Crab,3'03' / 1m,65lb / 29.5kg,Mushroom,47
+246,Gothita,Little,Psychic,Brat,1'04' / 0.4m,12.8lb / 5.8kg,Fixation,574
+247,Gothorita,Psychic,Brat,,2'04' / 0.7m,39.7lb / 18kg,Manipulate,575
+248,Gothitelle,Psychic,Brat,,4'11' / 1.5m,97lb / 44kg,Astral Body,576
+249,Sneasel,Ice,Dark,Ninja,2'11' / 0.9m,59.5lb / 27kg,Sharp Claw,215
+250,Weavile,Ice,Dark,Ninja,3'07' / 1.1m,75lb / 34kg,Sharp Claw,461
+251,Stufful,Fluffy,Gamer,,1'08' / 0.5m,15lb / 6.8kg,Flailing,759
+252.1,Bewear,Fluffy,Fighting,Gamer,6'11' / 2.1m,297.6lb / 135kg,Strong Arm,760
+252.2,Mega Bewear,Fluffy,Fighting,Gamer,6'11' / 2.1m,297.6lb / 135kg,Strong Arm,760
+253,Trubbish,Stinky,Thing,,2'00' / 0.6m,68.3lb / 31kg,Trash Bag,568
+254,Garbodor,Stinky,Thing,,6'03' / 1.9m,236.6lb / 107.3kg,Trash Heap,569
+255,Eiscue,Ice,Thing,,4'07' / 1.4m,196.2lb / 89kg,Penguin,875
+256,Voltorb,Fast,Electric,Ball,1'08' / 0.5m,28.7lb / 13kg,Ball,100
+257,Electrode,Fast,Ball,Electric,3'11' / 1.2m,156.5lb / 71kg,Ball,101
+258,Rufflet,Dark,Baby,Florida,1'08' / 0.5m,23.1lb / 10.5kg,Eaglet,627
+259,Braviary,Dark,Flying,Florida,5'07' / 1.7m,95.7lb / 43.4kg,Valiant,628
+260.1,Kangaskhan,Family,,,7'03' / 2.2m,220.5lb / 100kg,Parent,115
+260.2,Mega Kangaskhan,VGC,Family,Guys,7'03' / 2.2m,220.5lb / 100kg,Parent,115
+261,Horsea,Water,Gun,,1'04' / 0.4m,17.6lb / 8kg,Dragon,116
+262,Seadra,Water,Gun,,3'11' / 1.2m,55.1lb / 25kg,Dragon,117
+263,Kingdra,Dragon,Water,Gun,5'11' / 1.8m,335.1lb / 152kg,Dragon,230
+264,Nosepass,Rock,,,3'03' / 1m,213.8lb / 97kg,Compass,299
+265.1,Probopass,Rock,Steel,,4'07' / 1.4m,749.6lb / 340kg,Compass,476
+265.2,Mega Probopass,Rock,Steel,Mario,4'07' / 1.4m,749.6lb / 340kg,Compass,476
+266,Gulpin,Poison,Deez Nuts,,1'04' / 0.4m,22.7lb / 10.3kg,Stomach,316
+267,Swalot,Poison,Deez Nuts,,5'07' / 1.7m,176.4lb / 80kg,Poison Bag,317
+268,Grimer,Stinky,Poison,,2'04' / 0.7m,92.6lb / 42kg,Sludge,88
+269,Muk,Stinky,Poison,,3'03' / 1m,114.6lb / 52kg,Sludge,89
+270,Hatenna,Magic,Vibes,,1'04' / 0.4m,7.5lb / 3.4kg,Calm,856
+271,Hattrem,Magic,Vibes,,2'00' / 0.6m,10.6lb / 4.8kg,Serene,857
+272.1,Hatterene,Magic,Gender,Vibes,6'11' / 2.1m,11.2lb / 5.1kg,Silent,858
+272.2,Mega Hatterene (Gmax),Magic,Gender,Vibes,6'11' / 2.1m,11.2lb / 5.1kg,Silent,858
+273,Riolu,Furry,Friend,,2'04' / 0.7m,44.5lb / 20.2kg,Emanation,447
+274.1,Lucario,Furry,Goku,Friend,4'03' / 1.3m,108.9lb / 49.4kg,Aura,448
+274.2,Mega Lucario,Holy,Furry,Goku,4'03' / 1.3m,108.9lb / 49.4kg,Aura,448
+275,Cottonee,Fluffy,Fairy,,1'00' / 0.3m,1.3lb / 0.6kg,Cotton Puff,546
+276,Whimsicott,Fluffy,Fairy,VGC,2'04' / 0.7m,14.6lb / 6.6kg,Windveiled,547
+277,Bounsweet,Gaslight,,,1'00' / 0.3m,7.1lb / 3.2kg,Fruit,761
+278,Steenee,Gaslight,Gatekeep,,2'04' / 0.7m,18.1lb / 8.2kg,Fruit,762
+279,Tsareena,Gaslight,Gatekeep,Girlboss,3'11' / 1.2m,47.2lb / 21.4kg,Fruit,763
+280,Krabby,Crab,,,1'04' / 0.4m,14.3lb / 6.5kg,River Crab,98
+281.1,Kingler,Crab,,,4'03' / 1.3m,132.3lb / 60kg,Pincer,99
+281.2,Mega Kingler (Gmax),Crab,,,4'03' / 1.3m,132.3lb / 60kg,Pincer,99
+282,Budew,Grass,Poison,Baby,0'08' / 0.2m,2.6lb / 1.2kg,Bud,406
+283,Roselia,Grass,Poison,Gender,1'00' / 0.3m,4.4lb / 2kg,Thorn,315
+284,Roserade,Grass,Poison,Gender,2'11' / 0.9m,32lb / 14.5kg,Bouquet,407
+285,Poliwag,Baby,Frog,,2'00' / 0.6m,27.3lb / 12.4kg,Tadpole,60
+286,Poliwhirl,Frog,,,3'03' / 1m,44.1lb / 20kg,Tadpole,61
+287,Poliwrath,Hater,Frog,,4'03' / 1.3m,119lb / 54kg,Tadpole,62
+288,Politoed,Water,Frog,,3'07' / 1.1m,74.7lb / 33.9kg,Frog,186
+289,Charcadet,Baby,Ninja,Fire,2'00' / 0.6m,23.1lb / 10.5kg,Fire Child,935
+290,Armarouge,Psychic,Ninja,Fire,4'11' / 1.5m,187.4lb / 85kg,Fire Warrior,936
+291,Ceruledge,Ghost,Ninja,Fire,5'03' / 1.6m,136.7lb / 62kg,Fire Blades,937
+292,Cyclizar,Fast,Dragon,Thing,5'03' / 1.6m,138.9lb / 63kg,Mount,967
+293,Applin,Dragon,Food,,0'08' / 0.2m,1.1lb / 0.5kg,Apple Core,840
+294.1,Flapple,Flying,Dragon,Food,1'00' / 0.3m,2.2lb / 1kg,Apple Wing,841
+294.2,Mega Flapple (Gmax),Flying,Dragon,Food,1'00' / 0.3m,2.2lb / 1kg,Apple Wing,841
+295.1,Appletun,Grass,Dragon,Food,1'04' / 0.4m,28.7lb / 13kg,Apple Nectar,842
+295.2,Mega Appletun (Gmax),Grass,Dragon,Food,1'04' / 0.4m,28.7lb / 13kg,Apple Nectar,842
+296,Dipplin,Dragon,Food,,1'04' / 0.4m,9.7lb / 4.4kg,Candy Apple,1011
+297.1,Hydrapple,Dragon,Food,Guys,5'11' / 1.8m,205lb / 93kg,Apple Hydra,1019
+297.2,Mega Hydrapple,Dragon,Food,Guys,5'11' / 1.8m,205lb / 93kg,Apple Hydra,1019
+298,Zangoose,Hater,,,4'03' / 1.3m,88.8lb / 40.3kg,Cat Ferret,335
+299,Seviper,Hater,,,8'10' / 2.7m,115.7lb / 52.5kg,Fang Snake,336
+300,Treecko,Grass,Ninja,,1'08' / 0.5m,11lb / 5kg,Wood Gecko,252
+301,Grovyle,Grass,Ninja,,2'11' / 0.9m,47.6lb / 21.6kg,Wood Gecko,253
+302.1,Sceptile,Grass,Ninja,Kaiju,6'03' / 1.9m,121.7lb / 55.2kg,Forest,254
+302.2,Mega Sceptile,Grass,Ninja,Kaiju,6'03' / 1.9m,121.7lb / 55.2kg,Forest,254
+303,Torchic,Fire,Bird,,1'04' / 0.4m,5.5lb / 2.5kg,Chick,255
+304,Combusken,Firefighting,Bird,Food,2'11' / 0.9m,43lb / 19.5kg,Young Fowl,256
+305.1,Blaziken,Firefighting,Bird,Food,6'03' / 1.9m,114.6lb / 52kg,Blaze,257
+305.2,Mega Blaziken,Firefighting,Bird,Food,6'03' / 1.9m,114.6lb / 52kg,Blaze,257
+306,Mudkip,Water,Reddit,,1'04' / 0.4m,16.8lb / 7.6kg,Mud Fish,258
+307,Marshtomp,Water,Ground,Gamer,2'04' / 0.7m,61.7lb / 28kg,Mud Fish,259
+308.1,Swampert,Water,Ground,Gamer,6'03' / 1.9m,224.9lb / 102kg,Mud Fish,260
+308.2,Mega Swampert,Water,Ground,Gamer,6'03' / 1.9m,224.9lb / 102kg,Mud Fish,260
+309,Varoom,Fast,Thing,,3'03' / 1m,77.2lb / 35kg,Single-Cyl,965
+310,Revavroom,Fast,Family,Thing,5'11' / 1.8m,264.6lb / 120kg,Multi-Cyl,966
+311,Wynaut,Baby,Uno Reverse,,2'00' / 0.6m,30.9lb / 14kg,Bright,360
+312,Wobbuffet,Psychic,Uno Reverse,,4'03' / 1.3m,62.8lb / 28.5kg,Patient,202
+313,Vanillite,Ice,Baby,Food,1'04' / 0.4m,12.6lb / 5.7kg,Fresh Snow,582
+314,Vanillish,Ice,Food,,3'07' / 1.1m,90.4lb / 41kg,Icy Snow,583
+315,Vanilluxe,Ice,Food,Guys,4'03' / 1.3m,126.8lb / 57.5kg,Snowstorm,584
+316.1,Ligmiblin,Goblin,Deez Nuts,Gaslight, / m,lb / kg,Ligma,
+316.2,Mega Ligmiblin,Goblin,Deez Nuts,, / m,lb / kg,Ligma,
+317,Basculin,Hater,Water,Food,3'03' / 1m,39.7lb / 18kg,Hostile,550
+318,Basculegion,Hater,Unalive,Water,9'10' / 3m,242.5lb / 110kg,Big Fish,902
+319,Omanyte,Holy,Ancient,,1'04' / 0.4m,16.5lb / 7.5kg,Spiral,138
+320,Omastar,Holy ,Ancient,,3'03' / 1m,77.2lb / 35kg,Spiral,139
+321,Anorith,Ancient,Bug,,2'04' / 0.7m,27.6lb / 12.5kg,Old Shrimp,347
+322,Armaldo,Ancient,Crab,Bug,4'11' / 1.5m,150.4lb / 68.2kg,Plate,348
+323,Tyrunt,Ancient,Hater,,2'07' / 0.8m,57.3lb / 26kg,Royal Heir,696
+324,Tyrantrum,Ancient,Hater,,8'02' / 2.5m,595.2lb / 270kg,Despot,697
+325,Chingling,Song,,,0'08' / 0.2m,1.3lb / 0.6kg,Bell,433
+326,Chimecho,Song,,,3'11' / 1.2m,17.6lb / 8kg,Wind Chime,358
+327,Karrablast,Little,Ugly,Bug,1'08' / 0.5m,13lb / 5.9kg,Clamping,588
+328,Escavalier,Sharp,Holy,Bug,3'03' / 1m,72.8lb / 33kg,Cavalry,589
+329,Shelmet,Little,Bug,Thing,1'04' / 0.4m,17lb / 7.7kg,Snail,616
+330,Accelgor,Fast,Ninja,Bug,2'07' / 0.8m,55.8lb / 25.3kg,Shell Out,617
+331,Porygon,Ancient,Gamer,,2'07' / 0.8m,80.5lb / 36.5kg,Virtual,137
+332,Porygon2,Future,Gamer,,2'00' / 0.6m,71.7lb / 32.5kg,Virtual,233
+333,Porygon-Z,???,Gamer,,2'11' / 0.9m,75lb / 34kg,Virtual,474
+334,Swablu,Fluffy,Song,Flying,1'04' / 0.4m,2.6lb / 1.2kg,Cotton Bird,333
+335.1,Altaria,Fluffy,Song,Flying,4'11' / 1.5m,45.4lb / 20.6kg,Humming,334
+335.2,Mega Altaria,Fluffy,Song,Flying,4'11' / 1.5m,45.4lb / 20.6kg,Humming,334
+336,Honedge,Sharp,Ghost,,2'07' / 0.8m,4.4lb / 2kg,Sword,679
+337,Doublade,Sharp,Ghost,Guys,2'07' / 0.8m,9.9lb / 4.5kg,Sword,680
+338,Aegislash,Sharp,Ghost,,5'07' / 1.7m,116.8lb / 53kg,Royal Sword,681
+339,Feebas,Water,Ugly,,2'00' / 0.6m,16.3lb / 7.4kg,Fish,349
+340,Milotic,Water,Gender,,20'04' / 6.2m,357.1lb / 162kg,Tender,350
+341,Mimikyu,Freak,Sus,Ghost,0'08' / 0.2m,1.5lb / 0.7kg,Disguise,778
+342,Klefki,Thing,,,0'08' / 0.2m,6.6lb / 3kg,Key Ring,707
+343.1,Falinks,Silly,Little,Guys,9'10' / 3m,136.7lb / 62kg,Formation,870
+343.2,Mega Falinks,Silly,Guys,,9'10' / 3m,136.7lb / 62kg,Formation,870
+344,Genesect,Ancient,Future,Bug,4'11' / 1.5m,181.9lb / 82.5kg,Paleozoic,649
+345,Nihilego,Anime,Space,Poison,3'11' / 1.2m,122.4lb / 55.5kg,Parasite,793
+346,Buzzwole,Fighting,Space,Freak,7'10' / 2.4m,735.5lb / 333.6kg,Swollen,794
+347,Pheromosa,Girlboss,Space,Brat,5'11' / 1.8m,55.1lb / 25kg,Lissome,795
+348,Guzzlord,Crab,Space,Kaiju,18'01' / 5.5m,1957.7lb / 888kg,Junkivore,799
+349,Stakataka,Steel,Space,Gatekeep,18'01' / 5.5m,1807.8lb / 820kg,Rampart,805
+350,Blacephalon,Fire,Space,Freak,5'11' / 1.8m,28.7lb / 13kg,Fireworks,806
+351,Gimmighoul,Little,Reddit,Wealth,0'04' / 0.1m,0.2lb / 0.1kg,Coin Chest,999
+352,Gholdengo,VGC,Reddit,Wealth,3'11' / 1.2m,66.1lb / 30kg,Coin Entity,1000
+353,Kubfu,Little,VGC,,2'00' / 0.6m,26.5lb / 12kg,Wushu,891
+354.1,Urshifu-Single,Fighting,Dark,VGC,6'03' / 1.9m,231.5lb / 105kg,Wushu,892
+354.2,Urshifu-Rapid,Fighting,Water,VGC,6'03' / 1.9m,231.5lb / 105kg,Wushu,892
+355,Duraludon,Gun,,,5'11' / 1.8m,88.2lb / 40kg,Alloy,884
+356.1,Archaludon,Steel,Dragon,Gun,6'07' / 2m,132.3lb / 60kg,Alloy,1018
+356.2,Mega Archaludon,Anime,Dragon,Gun,6'07' / 2m,132.3lb / 60kg,Alloy,1018
+357.1,Meloetta,Song,Brat,,2'00' / 0.6m,14.3lb / 6.5kg,Melody,648
+357.2,Meloetta Pirouette,Dance,Brat,,2'00' / 0.6m,14.3lb / 6.5kg,Melody,648
+358,Dratini,Little,Dragon,Friend,5'11' / 1.8m,7.3lb / 3.3kg,Dragon,147
+359,Dragonair,Dragon,Friend,,13'01' / 4m,36.4lb / 16.5kg,Dragon,148
+360,Dragonite,Dragon,Kaiju,Friend,7'03' / 2.2m,639.3lb / 290kg,Dragon,149
+360.1,Mega Dragonite,Dragon,Kaiju,Friend,7'03' / 2.2m,639.3lb / 290kg,Dragon,149
+361,Bagon,Ancient,Dragon,,2'00' / 0.6m,92.8lb / 42.1kg,Rock Head,371
+362,Shelgon,Ancient,Dragon,,3'07' / 1.1m,243.6lb / 110.5kg,Endurance,372
+363.1,Salamence,Ancient,Dragon,Flying,5'11' / 1.8m,248.2lb / 112.6kg,Dragon,373
+363.2,Mega Salamence,Ancient,Dragon,Flying,5'11' / 1.8m,248.2lb / 112.6kg,Dragon,373
+364,Beldum,Steel,Space,,2'00' / 0.6m,209.9lb / 95.2kg,Iron Ball,374
+365,Metang,Steel,Space,Guys,3'11' / 1.2m,446.4lb / 202.5kg,Iron Claw,375
+366.1,Metagross,Steel,Space,Guys,8'02' / 2.5m,2078.7lb / 942.9kg,Iron Leg,376
+366.2,Mega Metagross,Space,Crab,Guys,8'02' / 2.5m,2078.7lb / 942.9kg,Iron Leg,376
+367,Dreepy,Gun,Ghost,Baby,1'08' / 0.5m,4.4lb / 2kg,Lingering,885
+368,Drakloak,Gun,Ghost,Guys,4'07' / 1.4m,24.3lb / 11kg,Caretaker,886
+369,Dragapult,Gun,Ghost,Guys,9'10' / 3m,110.2lb / 50kg,Stealth,887
+370,Celebi,Magic,Future,Grass,2'00' / 0.6m,11lb / 5kg,Time Travel,251
+371,Flutter Mane,Ancient,VGC,Fairy,4'07' / 1.4m,8.8lb / 4kg,Paradox,987
+372,Slither Wing,Ancient,Bug,Friend,10'06' / 3.2m,202.8lb / 92kg,Paradox,988
+373,Scream Tail,Ancient,Song,Yapper,3'11' / 1.2m,17.6lb / 8kg,Paradox,985
+374.1,Roaring Moon,Ancient,Dark,Kaiju,6'07' / 2m,837.8lb / 380kg,Paradox,1005
+374.2,Mega Roaring Moon,Ancient,Dragon,Kaiju,6'07' / 2m,837.8lb / 380kg,Paradox,1005
+375,Iron Bundle,Future,Ball,Thing,2'00' / 0.6m,24.3lb / 11kg,Paradox,991
+376,Iron Hands,Future,VGC,Electric,5'11' / 1.8m,839.3lb / 380.7kg,Paradox,992
+377,Iron Thorns,Future,Rock,Kaiju,5'03' / 1.6m,668lb / 303kg,Paradox,995
+378.1,Iron Valiant,Future,Sharp,Gender,4'07' / 1.4m,77.2lb / 35kg,Paradox,1006
+378.2,Mega Iron Valiant,Future,Sharp,Gender,4'07' / 1.4m,77.2lb / 35kg,Paradox,1006
+379,MissingNo.,Bird,Normal,,"3'3"" / m",22lb / kg,???,0
+380,Meltan,Little,Thing,,0'08' / 0.2m,17.6lb / 8kg,Hex Nut,808
+381,Melmetal,Steel,Thing,,8'02' / 2.5m,1763.7lb / 800kg,Hex Nut,809
+382,Shaymin,Grass,Friend,,1'04' / 0.4m,11.5lb / 5.2kg,Gratitude,492
+383,Sans,Sans,,, / m,lb / kg,Undertale,Sans
+384.1,Tornadus,Holy,Flying,VGC,4'07' / 1.4m,138.9lb / 63kg,Cyclone,641
+384.2,Tornadus Therian,Holy,Flying,Hater,4'07' / 1.4m,138.9lb / 63kg,Cyclone,641
+385.1,Thundurus,Holy,Electric,VGC,9'10' / 3m,134.5lb / 61kg,Bolt Strike,642
+385.2,Thundurs Therian,Holy,Electric,Hater,9'10' / 3m,134.5lb / 61kg,Bolt Strike,642
+386.1,Landorus,Holy,Ground,Hater,4'03' / 1.3m,149.9lb / 68kg,Abundance,645
+386.2,Landorus Therian,Holy,Ground,VGC,4'03' / 1.3m,149.9lb / 68kg,Abundance,645
+387.1,Enamorus,Holy,Fairy,Girlboss,5'03' / 1.6m,105.8lb / 48kg,Love-Hate,905
+387.2,Enamorus Therian,Holy,Fairy,Crab,5'03' / 1.6m,105.8lb / 48kg,Love-Hate,905
+388,Regisus,Sus,,, / m,lb / kg,Giant,
+389,Regifur,Furry,,, / m,lb / kg,Giant,
+390,Regigame,Gamer,,, / m,lb / kg,Giant,
+391,Groudon,Ground,Hater,,16'05' / 5m,2204lb / 999.7kg,Continent,383
+392,Kyogre,Water,Hater,,32'02' / 9.8m,948lb / 430kg,Sea Basin,382
+393.1,Rayquaza,Emerald,,,35'05' / 10.8m,864.2lb / 392kg,Sky High,384
+393.2,Mega Rayquaza,Holy,Emerald,,35'05' / 10.8m,864.2lb / 392kg,Sky High,384
+394,Jirachi,Space,Song,Friend,1'00' / 0.3m,2.4lb / 1.1kg,Wish,385
+395.1,Deoxys,Space,Crab,,5'07' / 1.7m,134lb / 60.8kg,DNA,386
+395.2,Mega Deoxys,Space,Crab,,5'07' / 1.7m,134lb / 60.8kg,DNA,386
+396.1,Diancie,Sharp,Wealth,Rock,3'07' / 1.1m,61.3lb / 27.8kg,Jewel,719
+396.2,Mega Diancie,Sharp,Wealth,Girlboss,3'07' / 1.1m,61.3lb / 27.8kg,Jewel,719
+397.1,Terapagos,Every,Single ,Type,5'07' / 1.7m,169.8lb / 77kg,Terrastal,1024
+397.2,Terapagos (Terastal Form),Every,Single ,Type,5'07' / 1.7m,169.8lb / 77kg,Terrastal,1024
+397.3,Mega Terapagos (Stellar Form),Every,Single ,Type,5'07' / 1.7m,169.8lb / 77kg,Terrastal,1024
+398,Arceus,Holy,Holy,,10'06' / 3.2m,705.5lb / 320kg,Alpha,493
+399,Petey Piranha,Silly,Mario,Grass,19'08' / m,220.5lb / kg,Mariomon,Petey Piranha
+400,King Bob-omb,Holy,Mario,Firefighting,11'10' / m,1102.3lb / kg,Mariomon,King Bob-omb
+401,Gooper Blooper,Stinky,Mario,Water,24'11' / m,176.4lb / kg,Mariomon,Gooper Blooper

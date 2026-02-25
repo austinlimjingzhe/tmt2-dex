@@ -18,6 +18,9 @@ export default function HomeScreen({ navigation }) {
   const [selected, setSelected] = useState("");
   const [selectedName, setSelectedName] = useState("");
   const [selectedTypes, setSelectedTypes] = useState([]);
+  const [selectedCategory, setSelectedCategory] = useState("");
+  const [selectedHeight, setSelectedHeight] = useState("");
+  const [selectedWeight, setSelectedWeight] = useState("");
 
   // Load CSV once on mount and populate searchable dropdown
   useEffect(() => {
@@ -25,7 +28,7 @@ export default function HomeScreen({ navigation }) {
 
     async function loadDexCsv() {
       // CSV path: assets/data/tmt_dex.csv
-      const asset = Asset.fromModule(require("../assets/data/TMT Dex.csv"));
+      const asset = Asset.fromModule(require("../assets/data/TMT_Dex.csv"));
       await asset.downloadAsync();
 
       const res = await fetch(asset.uri);
@@ -40,9 +43,13 @@ export default function HomeScreen({ navigation }) {
         .map((r) => {
           const dexRaw = r["Dex"] ?? r["dex"] ?? r["DEX"];
           const nameRaw = r["Name"] ?? r["name"] ?? r["NAME"];
+          const categoryRaw = r["Category"] ?? r["category"] ?? r["CATEGORY"];
+          const heightRaw = r["Height"] ?? r["height"] ?? r["HEIGHT"];
+          const weightRaw = r["Weight"] ?? r["weight"] ?? r["WEIGHT"];
 
           const dexNum = Number(String(dexRaw ?? "").trim());
           const name = String(nameRaw ?? "").trim();
+          const natRaw = r["National Dex"] ?? r["National_Dex"] ?? r["national dex"] ?? r["national_dex"] ?? r["NATIONAL DEX"] ?? "";
 
           const t1 = String(r["Type 1"] ?? "").trim();
           const t2 = String(r["Type 2"] ?? "").trim();
@@ -58,6 +65,10 @@ export default function HomeScreen({ navigation }) {
             value: String(dexNum), // or dex3 if you want "001" everywhere
             name,
             types,
+            category: String(categoryRaw ?? "").trim(),
+            height: String(heightRaw ?? "").trim(),
+            weight: String(weightRaw ?? "").trim(),
+            nationalDex: String(natRaw ?? "").trim(),
           };
         })
         .filter(Boolean);
@@ -71,7 +82,7 @@ export default function HomeScreen({ navigation }) {
 
     loadDexCsv().catch((e) => {
       console.error(e);
-      Alert.alert("CSV load failed", "Could not load assets/data/TMT Dex.csv");
+      Alert.alert("CSV load failed", "Could not load assets/data/TMT_Dex.csv");
     });
 
     return () => {
@@ -110,6 +121,9 @@ export default function HomeScreen({ navigation }) {
           onChange={(item) => {
             setSelected(item.value);
             setSelectedName(item.name);
+            setSelectedCategory(item.category ?? "");
+            setSelectedHeight(item.height ?? "");
+            setSelectedWeight(item.weight ?? "");
             setSelectedTypes(item.types ?? []);
                     
             // close dropdown
@@ -131,7 +145,19 @@ export default function HomeScreen({ navigation }) {
             const opt = options.find((o) => String(o.value) === String(selected));
             const nameToSend = opt?.name ?? selectedName ?? "";
             const typesToSend = opt?.types ?? [];
-            navigation.navigate("Entry", { id: selected, name: nameToSend, types: typesToSend});
+            const categoryToSend = opt?.category ?? "";
+            const heightToSend = opt?.height ?? "";
+            const weightToSend = opt?.weight ?? "";
+            const nationalToSend = opt?.nationalDex ?? "";
+            navigation.navigate("Entry", { 
+              id: selected, 
+              name: nameToSend, 
+              types: typesToSend,
+              category: categoryToSend,
+              height: heightToSend,
+              weight: weightToSend,
+              nationalDex: nationalToSend,
+            });
           }}
         />
         {/*
