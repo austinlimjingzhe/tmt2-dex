@@ -33,9 +33,17 @@ yarn-error.*
 # local env files
 .env*.local
 
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+
 # typescript
 *.tsbuildinfo
 
 # generated native folders
 /ios
 /android
+
+# assets from other creators/organizations
+assets/

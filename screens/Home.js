@@ -28,7 +28,7 @@ export default function HomeScreen({ navigation }) {
 
     async function loadDexCsv() {
       // CSV path: assets/data/tmt_dex.csv
-      const asset = Asset.fromModule(require("../assets/data/TMT_Dex.csv"));
+      const asset = Asset.fromModule(require("../assets/data/tmt_dex.csv"));
       await asset.downloadAsync();
 
       const res = await fetch(asset.uri);
@@ -82,7 +82,7 @@ export default function HomeScreen({ navigation }) {
 
     loadDexCsv().catch((e) => {
       console.error(e);
-      Alert.alert("CSV load failed", "Could not load assets/data/TMT_Dex.csv");
+      Alert.alert("CSV load failed", "Could not load assets/data/tmt_dex.csv");
     });
 
     return () => {

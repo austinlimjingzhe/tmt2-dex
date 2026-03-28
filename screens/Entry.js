@@ -53,7 +53,7 @@ export default function EntryScreen({ route, navigation }) {
 
       // Your file name (with spaces) — must match exactly
       const asset = Asset.fromModule(
-        require("../assets/data/Too_Many_Types_2.csv")
+        require("../assets/data/too_many_types_2.csv")
       );
       await asset.downloadAsync();
 
